@@ -21,10 +21,11 @@ LUCI_MINIFY_CSS:=0
 # bytecode would require the SDK's ucode format (see issue #715).
 LUCI_MINIFY_UT:=0
 
-define Build/Prepare/luci-theme-argon
+define Package/luci-theme-argon/conffiles
+/etc/config/argon
 /www/luci-static/argon/background/
 endef
 
-include $(TOPDIR)/feeds/luci/luci.mk
+include ../../luci.mk
 
 # call BuildPackage - OpenWrt buildroot signature
