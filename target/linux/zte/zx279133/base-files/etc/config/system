@@ -1,0 +1,27 @@
+
+config system
+	option hostname 'HXZN'
+	option timezone 'CST-8'
+	option zonename 'Asia/Shanghai'
+	option ttylogin '0'
+	option log_size '128'
+	option urandom_seed '0'
+	option zte_pon_mac_init '1'
+	option zte_duid_ll_migrated '1'
+	option sr1010_defaults '1'
+	option zte_onu_net_init '1'
+	option log_proto 'udp'
+	option conloglevel '8'
+	option cronloglevel '7'
+	option zram_comp_algo 'lzo'
+
+config timeserver 'ntp'
+	list server 'ntp.tencent.com'
+	list server 'ntp1.aliyun.com'
+	list server 'ntp.ntsc.ac.cn'
+	list server 'cn.ntp.org.cn'
+
+config imm_init
+	option lang '1'
+	option system_chn '1'
+	option apk_mirror 'https://mirrors.vsean.net/openwrt'
